@@ -1,0 +1,3 @@
+/Users/yashbalayan/Desktop/CEREVIA-main/backend/build/CMakeFiles/backend.dir
+/Users/yashbalayan/Desktop/CEREVIA-main/backend/build/CMakeFiles/edit_cache.dir
+/Users/yashbalayan/Desktop/CEREVIA-main/backend/build/CMakeFiles/rebuild_cache.dir
